@@ -14,13 +14,19 @@
   <a href="LICENSE">MIT license</a>
 </p>
 
+## How it works
+
 Keep the same delegation workflow when you switch coding agents. With the [`antigravity-agent` skill](.agents/skills/antigravity-agent/SKILL.md), your primary agent hands a review or code change to the local `agy` CLI, then checks the result.
 
-## Demo
+![Claude Code, Codex, OpenCode or Cursor uses the skill to scope a task for Antigravity CLI. The diff or findings return to the primary agent for verification.](assets/delegation-workflow.svg)
 
-![Codex reproduces a shipping fee bug, Antigravity changes the threshold from > to >=, and Codex verifies all three tests pass.](assets/delegation-demo.gif)
+## Demo · Antigravity writes the fix, Claude reviews it
 
-Antigravity fixes a one-character bug in `shipping.js`. Codex verifies that free shipping starts at exactly $50. [Download the 16-second replay (MP4)](assets/delegation-demo.mp4)
+> Use antigravity-agent to fix free shipping on orders of $50 or more. Let Antigravity edit shipping.js. You review the diff and run tests.
+
+![Illustrated Claude Code session showing Antigravity fixing the shipping threshold and Claude reviewing the diff and running three passing tests.](assets/delegation-demo.gif)
+
+This illustrated Claude Code session uses the diff and test results from a real Antigravity run. [Download the 18-second demo (MP4)](assets/delegation-demo.mp4)
 
 ## Quick start
 

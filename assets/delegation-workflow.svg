@@ -1,0 +1,51 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1320" height="368" viewBox="0 0 1320 368"
+     role="img" aria-labelledby="title description">
+  <title id="title">Delegating work to Antigravity CLI</title>
+  <desc id="description">Claude Code, Codex, OpenCode or Cursor uses the antigravity-agent skill to scope a task for Antigravity CLI. The same primary agent checks the returned diff or findings.</desc>
+  <style>
+    text { font-family: "Segoe UI", Arial, sans-serif; text-anchor: middle; }
+    .heading { font-size: 32px; font-weight: 650; }
+    .detail { font-size: 27px; fill: #dedee5; }
+    .return { font-size: 27px; fill: #9ce7b5; font-weight: 600; }
+    .icon { fill: none; stroke-width: 3.5px; stroke-linejoin: round; stroke-linecap: round; }
+    .edge { fill: none; stroke: #9696a3; stroke-width: 3px; stroke-linejoin: round; stroke-linecap: round; }
+  </style>
+
+  <rect width="1320" height="368" rx="18" fill="#171718"/>
+  <g fill="#212124" stroke="#424247" stroke-width="2">
+    <rect x="36" y="32" width="360" height="211" rx="16"/>
+    <rect x="471" y="32" width="378" height="211" rx="16"/>
+    <rect x="924" y="32" width="360" height="211" rx="16"/>
+  </g>
+  <path class="edge" d="M412 138h41m-12-12 12 12-12 12 M865 138h41m-12-12 12 12-12 12"/>
+
+  <g transform="translate(216 0)">
+    <g class="icon" stroke="#f39573">
+      <rect x="-22" y="55" width="44" height="34" rx="5"/>
+      <path d="m-12 65 7 7-7 7m13-1h10"/>
+    </g>
+    <text class="heading" y="133" fill="#f39573">Primary agent</text>
+    <text class="detail" y="177">Claude Code · Codex</text>
+    <text class="detail" y="212">OpenCode · Cursor</text>
+  </g>
+  <g transform="translate(660 0)">
+    <g class="icon" stroke="#c2b6ff">
+      <path d="M-20 62h8m11 0h21m-40 21H1m11 0h8"/>
+      <circle cx="-6.5" cy="62" r="5.5"/>
+      <circle cx="6.5" cy="83" r="5.5"/>
+    </g>
+    <text class="heading" y="133" fill="#c2b6ff">antigravity-agent</text>
+    <text class="detail" y="177">Sets the scope, model</text>
+    <text class="detail" y="212">and permissions</text>
+  </g>
+  <g transform="translate(1104 0)">
+    <path class="icon" stroke="#89d9f2" d="m-13 61-12 11 12 11m26-22 12 11-12 11M5 54-5 90"/>
+    <text class="heading" y="133" fill="#89d9f2">Antigravity CLI</text>
+    <text class="detail" y="177">Edits code or reviews</text>
+    <text class="detail" y="212">the selected files</text>
+  </g>
+
+  <path class="icon" stroke="#86dca0" d="M1104 244v48q0 14-14 14H230q-14 0-14-14v-31m-11 11 11-11 11 11"/>
+  <rect x="311" y="281" width="698" height="50" fill="#171718"/>
+  <text class="return" x="660" y="315">The primary agent verifies the changes or findings</text>
+</svg>
