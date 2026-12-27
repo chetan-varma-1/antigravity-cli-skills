@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="./antigravity%20skills%20logo.png" alt="Antigravity CLI Skills logo" width="184">
+  <img src="./assets/antigravity-skills-logo.png" alt="Antigravity CLI Skills logo" width="184">
 </p>
 
 <h1 align="center">Antigravity CLI Skills</h1>
