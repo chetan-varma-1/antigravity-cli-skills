@@ -37,3 +37,5 @@ This illustrated Claude Code session uses the diff and test results from a real 
 > Use the antigravity-agent skill to review my current diff for regressions. Verify each finding against the code and cite the file and line. Leave files unchanged.
 
 Your primary agent needs local shell access. Delegated tasks use your Antigravity account and quota. [Google's docs MCP](SETUP.md#3-optional-google-documentation-mcp) is optional for troubleshooting.
+
+For similar delegation skills targeting other CLIs (including Claude Code), see [delegate-skills](https://github.com/amElnagdy/delegate-skills).
