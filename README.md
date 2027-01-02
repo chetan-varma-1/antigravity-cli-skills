@@ -11,6 +11,7 @@
 <p align="center">
   <a href="SETUP.md">Setup guide</a> ·
   <a href=".agents/skills/antigravity-agent/references/cli-commands.md">CLI reference</a> ·
+  <a href=".agents/skills/antigravity-agent/scripts/delegate.ps1">PowerShell wrapper</a> ·
   <a href="LICENSE">MIT license</a>
 </p>
 
